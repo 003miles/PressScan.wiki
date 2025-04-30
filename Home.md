@@ -201,6 +201,7 @@ Large language models, by contrast:
 - Are **pre-trained on diverse web-scale corpora**, capturing a wide range of human language patterns and discursive strategies
 - Can **generalise to novel sentiment tasks** via carefully constructed prompts (Brown et al., 2020)
 - Show emerging capabilities for **reasoned judgement** when structured to "think aloud" (Wei et al., 2022)
+
 This makes LLMs particularly suitable for analysing sentiment as it is framed by the author or source text, rather than based on superficial lexical cues.
 > Importantly, the LLM is not asked for its own opinion, but rather to infer the *framing* or *sentiment implied by the author*
 ### Prompt Design Philosophy
