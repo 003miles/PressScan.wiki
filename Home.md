@@ -196,6 +196,7 @@ PressScan uses large language models (LLMs) to infer sentiment in structured tex
 Traditional sentiment analysis methods, such as lexicon-based systems, logistic regression, support vector machines or pre-trained classifiers, rely heavily on domain-specific labeled data, which is often incredibly difficult to obtain. While effective in constrained contexts (e.g. product reviews), these methods struggle in domains where sentiment is nuanced, implicit, or highly contextual, such as:
 - Political reporting and ideological framing
 - Public discourse on polarising social issues
+
 Large language models, by contrast:
 - Are **pre-trained on diverse web-scale corpora**, capturing a wide range of human language patterns and discursive strategies
 - Can **generalise to novel sentiment tasks** via carefully constructed prompts (Brown et al., 2020)
