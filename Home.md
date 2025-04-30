@@ -145,7 +145,7 @@ cat ~/.ssh/id_ed25519.pub
 ```bash
 ssh root@<your_runpod_ip> -p <runpod_port> -i ~/.ssh/id_ed25519
 ```
-> The *Connect* button under your deployed pod, should give you an automatically generated ssh connection command
+> The *Connect* button, under your deployed pod, should give you an automatically generated SSH connection command
 #### 4. Accessing Output Files via SFTP
 I recommend the [FileZilla](https://filezilla-project.org/) client to access the container disk where generated output will be stored. A connection can be made using the same IP, Port and SSH key used to connect. 
 A guide on setting this up can be found [here](https://filezillapro.com/docs/v3/basic-usage-instructions/ssh-private-keys-for-sftp/)
