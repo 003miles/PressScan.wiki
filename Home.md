@@ -230,6 +230,7 @@ Researchers using PressScan should remain critical of:
 - Biases introduced by pre-training data (e.g. overrepresentation of Western media sources)
 - Situations where subjective framing, sarcasm, or ambiguity leads to unstable outputs
 - The tendency of LLMs to over-explain or over-generalise
+
 Where appropriate, I encourage triangulating results with other qualitative or statistical methods.
 ### Suggested Applications
 - Framing analysis in media studies (e.g. portrayal of migrants, ethnic minorities)
